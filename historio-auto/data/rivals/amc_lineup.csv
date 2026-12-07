@@ -1,0 +1,32 @@
+entry_id,type,conglomerate,subsidiary,year,month,day,name,body_class,hp,style,mpg,price,hype_impact
+AMC_CAR_57_NASH,CAR,AMC,Nash,1957,1,1,Nash Ambassador Custom 327 Final Edition,Full-Size,255,62,15,2896,5
+AMC_CAR_57_HUDS,CAR,AMC,Hudson,1957,1,1,Hudson Hornet Hollywood 327 Final Edition,Full-Size,255,64,15,2896,6
+AMC_CAR_57_METR,CAR,AMC,Metropolitan,1957,1,1,Metropolitan 1500 Subcompact Hardtop,Subcompact,55,68,35,1626,7
+AMC_CAR_57_REB,CAR,AMC,Rambler,1957,3,1,Rambler Rebel 327 Fuel-Injected Sleeper,Intermediate,255,66,16,2786,11
+AMC_RD_58_FLSH,RD,AMC,AMC Engineering,1958,1,1,Flash-O-Matic Auto & Twin-Grip Limited-Slip,Drivetrain,8,4,1,0,6
+AMC_CAR_58_AMER,CAR,AMC,Rambler,1958,1,1,Rambler American 195 Economy Compact,Compact,90,54,29,1789,11
+AMC_CAR_59_AMB,CAR,AMC,Rambler,1959,1,1,Rambler Ambassador Custom 327 V8,Full-Size,270,64,15,2730,6
+AMC_CAR_61_CLAS,CAR,AMC,Rambler,1961,1,1,Rambler Classic Aluminum 195.6 Six,Intermediate,127,60,23,2150,7
+AMC_CAR_64_TARP,CAR,AMC,Rambler,1964,1,1,Rambler Tarpon Fastback Show Concept,Concept,138,80,22,0,8
+AMC_RD_64_T232,RD,AMC,AMC Engineering,1964,3,1,232ci & 199ci Torque Command 7-Main Sixes,Engine,155,6,5,0,7
+AMC_CAR_64_TYPH,CAR,AMC,Rambler,1964,5,1,Rambler Classic Typhoon 232 Hardtop,Intermediate,145,68,20,2509,7
+AMC_CAR_65_MARL,CAR,AMC,Rambler,1965,3,1,Rambler Marlin Fastback Personal Coupe,Personal Luxury,270,74,15,3100,9
+AMC_CAR_65_CAVL,CAR,AMC,AMC,1965,4,1,AMC Cavalier Symmetrical-Body Concept,Concept,155,76,20,0,7
+AMC_RD_66_GEN2,RD,AMC,AMC Engineering,1966,4,1,Gen-2 Thin-Wall 290/343/390 V8 Family,Engine,315,12,-2,0,10
+AMC_CAR_66_AMX1,CAR,AMC,AMC,1966,1,1,AMC AMX Project IV & Vignale Concepts,Concept,290,88,16,0,11
+AMC_CAR_67_REB,CAR,AMC,AMC,1967,1,1,AMC Rebel SST 343 Convertible,Intermediate,280,68,14,2784,7
+AMC_CAR_68_JAV,CAR,AMC,AMC,1967,9,26,AMC Javelin SST 343 Pony Car,Pony,280,84,15,2743,14
+AMC_CAR_68_AMX,CAR,AMC,AMC,1968,2,15,AMC AMX Two-Seater 390 V8 Sports Coupe,Sports,315,90,13,3245,16
+AMC_CAR_69_SCRM,CAR,AMC,AMC,1969,3,1,AMC Hurst SC/Rambler 390 Red-White-Blue,Compact,315,82,12,2998,14
+AMC_CAR_69_AMX3,CAR,AMC,AMC,1969,4,1,AMC AMX/3 Mid-Engine 390 V8 Prototype,Concept,340,96,12,0,13
+AMC_CAR_70_HORN,CAR,AMC,AMC,1969,9,23,AMC Hornet Compact Sedan,Compact,155,66,21,1994,10
+AMC_CAR_70_MACH,CAR,AMC,AMC,1970,1,1,AMC Rebel The Machine 390 4-Speed,Muscle,340,84,12,3475,15
+AMC_RD_70_GEN3,RD,AMC,AMC Engineering,1970,1,1,Gen-3 Dog-Leg-Port 304 & 360 V8s,Engine,295,10,-2,0,9
+AMC_CAR_70_GREM,CAR,AMC,AMC,1970,4,1,AMC Gremlin Kammback Subcompact,Subcompact,128,62,24,1879,15
+AMC_CAR_71_JAVX,CAR,AMC,AMC,1970,9,1,AMC Javelin AMX 401 Trans-Am Champion,Pony,330,88,12,3432,15
+AMC_RD_71_401,RD,AMC,AMC Engineering,1971,1,1,401ci Forged-Crank V8 & 258ci Big Six,Engine,330,10,-3,0,9
+AMC_CAR_71_SC36,CAR,AMC,AMC,1971,1,1,AMC Hornet SC/360 Compact Muscle,Compact,285,74,15,2663,11
+AMC_CAR_71_MAT,CAR,AMC,AMC,1971,1,1,AMC Matador 401 Machine-Package Sedan,Intermediate,330,68,13,3100,8
+AMC_RD_72_TRQC,RD,AMC,AMC Engineering,1972,1,1,Torque-Command Chrysler 727 Auto Swap,Drivetrain,5,4,2,0,6
+AMC_CAR_72_GREX,CAR,AMC,AMC,1972,1,1,AMC Gremlin X 304 V8 Pocket Rocket,Subcompact,150,68,18,2439,11
+AMC_CAR_74_MATX,CAR,AMC,AMC,1973,9,1,AMC Matador X Oleg Cassini Fastback Coupe,Intermediate,255,78,14,3699,9

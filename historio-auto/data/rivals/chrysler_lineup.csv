@@ -1,0 +1,39 @@
+entry_id,type,conglomerate,subsidiary,year,month,day,name,body_class,hp,style,mpg,price,hype_impact
+CHR_RD_57_TF,RD,CHRYSLER,Chrysler Engineering,1957,1,1,TorqueFlite 3-Speed Auto & Torsion-Aire,Drivetrain,10,12,1,0,8
+CHR_CAR_57_300C,CAR,CHRYSLER,Chrysler,1957,1,1,Chrysler 300C 392 Hemi,Full-Size,375,78,12,4929,13
+CHR_CAR_57_FURY,CAR,CHRYSLER,Plymouth,1957,2,1,Plymouth Fury 318 Dual-Quad,Full-Size,290,74,14,2925,9
+CHR_CAR_57_D500,CAR,CHRYSLER,Dodge,1957,3,1,Dodge Custom Royal D-500,Full-Size,310,72,13,3150,8
+CHR_RD_58_B383,RD,CHRYSLER,Chrysler Engineering,1958,9,1,383ci B-Series Wedge V8,Engine,325,6,-1,0,6
+CHR_CAR_59_IMP,CAR,CHRYSLER,Imperial,1959,1,1,Imperial Crown Southampton,Luxury,350,80,11,5403,7
+CHR_RD_60_SL6,RD,CHRYSLER,Chrysler Engineering,1960,1,1,225ci Slant-Six & Unibody Construction,Engine,145,8,8,0,7
+CHR_CAR_60_VAL,CAR,CHRYSLER,Plymouth,1960,1,1,Plymouth Valiant V-200,Compact,101,56,26,2053,8
+CHR_CAR_60_XNR,CAR,CHRYSLER,Plymouth,1960,3,1,Plymouth XNR Asymmetric Roadster Concept,Concept,250,86,18,0,6
+CHR_CAR_60_DART,CAR,CHRYSLER,Dodge,1960,1,1,Dodge Dart Phoenix 383,Full-Size,325,62,15,2595,7
+CHR_RD_62_MAXW,RD,CHRYSLER,Chrysler Race Group,1962,2,1,413ci & 426ci Max Wedge Ramcharger V8,Engine,420,14,-5,0,12
+CHR_CAR_62_SAV,CAR,CHRYSLER,Plymouth,1962,4,1,Plymouth Savoy 413 Max Wedge,Intermediate,410,60,11,2650,11
+CHR_CAR_63_TURB,CAR,CHRYSLER,Chrysler,1963,5,14,Chrysler Turbine Ghia Coupe,Concept,130,90,14,0,12
+CHR_RD_64_HEMI,RD,CHRYSLER,Chrysler Race Group,1964,2,1,426ci Street & Race Hemi V8,Engine,425,22,-6,0,16
+CHR_CAR_64_CUDA,CAR,CHRYSLER,Plymouth,1964,4,1,Plymouth Barracuda Fastback,Pony,235,68,18,2365,10
+CHR_CAR_65_COR,CAR,CHRYSLER,Dodge,1965,1,1,Dodge Coronet 426 Hemi,Intermediate,425,66,11,2850,12
+CHR_CAR_65_300L,CAR,CHRYSLER,Chrysler,1965,1,1,Chrysler 300L Final Letter Series,Full-Size,360,76,13,4153,7
+CHR_RD_66_440,RD,CHRYSLER,Chrysler Engineering,1966,1,1,440ci RB Magnum Big-Block V8,Engine,375,10,-4,0,9
+CHR_CAR_66_CHRG,CAR,CHRYSLER,Dodge,1966,1,1,Dodge Charger 426 Hemi Fastback,Muscle,425,82,11,3122,16
+CHR_CAR_67_GTX,CAR,CHRYSLER,Plymouth,1967,1,1,Plymouth Belvedere GTX 440,Muscle,375,74,12,3178,12
+CHR_RD_68_340,RD,CHRYSLER,Chrysler Engineering,1968,1,1,340ci LA High-Rev Small-Block V8,Engine,275,8,1,0,8
+CHR_CAR_68_RR,CAR,CHRYSLER,Plymouth,1968,1,1,Plymouth Road Runner 383,Muscle,335,72,13,2896,17
+CHR_CAR_68_CHRG2,CAR,CHRYSLER,Dodge,1968,1,1,Dodge Charger R/T 440 Coke-Bottle,Muscle,375,92,12,3480,19
+CHR_CAR_68_SBEE,CAR,CHRYSLER,Dodge,1968,3,1,Dodge Super Bee 383,Muscle,335,70,13,3027,13
+CHR_RD_69_6PAK,RD,CHRYSLER,Chrysler Race Group,1969,3,1,440 Six-Pack & 440+6 Triple-2BBL Induction,Engine,390,14,-4,0,11
+CHR_CAR_69_500,CAR,CHRYSLER,Dodge,1969,1,1,Dodge Charger 500 Aero Homologation,Muscle,425,86,10,3993,12
+CHR_CAR_69_DAYT,CAR,CHRYSLER,Dodge,1969,4,13,Dodge Charger Daytona Wing Car,Muscle,425,90,10,3993,18
+CHR_CAR_69_A12,CAR,CHRYSLER,Plymouth,1969,4,1,Plymouth Road Runner 440 Six-Pack Lift-Off Hood,Muscle,390,78,11,3420,14
+CHR_CAR_69_300F,CAR,CHRYSLER,Chrysler,1969,1,1,Chrysler 300 Fuselage Hardtop,Full-Size,350,76,12,4104,6
+CHR_CAR_70_CHAL,CAR,CHRYSLER,Dodge,1970,1,1,Dodge Challenger R/T 426 Hemi,Muscle,425,88,10,3266,18
+CHR_CAR_70_AAR,CAR,CHRYSLER,Plymouth,1970,3,1,Plymouth AAR 'Cuda 340 Six-Barrel,Pony,290,90,14,3966,15
+CHR_CAR_70_TA,CAR,CHRYSLER,Dodge,1970,3,1,Dodge Challenger T/A 340 Six-Pack,Pony,290,89,14,3900,14
+CHR_CAR_70_SBIRD,CAR,CHRYSLER,Plymouth,1970,1,1,Plymouth Superbird 426 Hemi Wing Car,Muscle,425,92,10,4298,19
+CHR_CAR_70_DUST,CAR,CHRYSLER,Plymouth,1970,1,1,Plymouth Duster 340 Twister,Compact,275,74,16,2547,12
+CHR_CAR_71_DEM,CAR,CHRYSLER,Dodge,1971,1,1,Dodge Demon 340,Compact,275,72,16,2721,10
+CHR_RD_72_ELEC,RD,CHRYSLER,Chrysler Engineering,1972,1,1,Solid-State Electronic Ignition System,Engine,-15,4,3,0,6
+CHR_CAR_73_DART,CAR,CHRYSLER,Dodge,1973,1,1,Dodge Dart Sport 340,Compact,240,66,17,2878,6
+CHR_CAR_74_DUST360,CAR,CHRYSLER,Plymouth,1974,1,1,Plymouth Duster 360 Last-Stand,Compact,245,68,16,3180,7

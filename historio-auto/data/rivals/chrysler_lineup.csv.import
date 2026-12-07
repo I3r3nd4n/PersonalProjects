@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b5q7oyqpv6gm3"
+
+[deps]
+
+files=["res://data/rivals/chrysler_lineup.type.translation", "res://data/rivals/chrysler_lineup.conglomerate.translation", "res://data/rivals/chrysler_lineup.subsidiary.translation", "res://data/rivals/chrysler_lineup.year.translation", "res://data/rivals/chrysler_lineup.month.translation", "res://data/rivals/chrysler_lineup.day.translation", "res://data/rivals/chrysler_lineup.name.translation", "res://data/rivals/chrysler_lineup.body.translation", "res://data/rivals/chrysler_lineup.hp.translation", "res://data/rivals/chrysler_lineup.style.translation", "res://data/rivals/chrysler_lineup.mpg.translation", "res://data/rivals/chrysler_lineup.price.translation", "res://data/rivals/chrysler_lineup.hype.translation"]
+
+source_file="res://data/rivals/chrysler_lineup.csv"
+dest_files=["res://data/rivals/chrysler_lineup.type.translation", "res://data/rivals/chrysler_lineup.conglomerate.translation", "res://data/rivals/chrysler_lineup.subsidiary.translation", "res://data/rivals/chrysler_lineup.year.translation", "res://data/rivals/chrysler_lineup.month.translation", "res://data/rivals/chrysler_lineup.day.translation", "res://data/rivals/chrysler_lineup.name.translation", "res://data/rivals/chrysler_lineup.body.translation", "res://data/rivals/chrysler_lineup.hp.translation", "res://data/rivals/chrysler_lineup.style.translation", "res://data/rivals/chrysler_lineup.mpg.translation", "res://data/rivals/chrysler_lineup.price.translation", "res://data/rivals/chrysler_lineup.hype.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

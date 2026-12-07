@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://d382p7kdohpqy"
+
+[deps]
+
+files=["res://data/rivals/ford_lineup.type.translation", "res://data/rivals/ford_lineup.conglomerate.translation", "res://data/rivals/ford_lineup.subsidiary.translation", "res://data/rivals/ford_lineup.year.translation", "res://data/rivals/ford_lineup.month.translation", "res://data/rivals/ford_lineup.day.translation", "res://data/rivals/ford_lineup.name.translation", "res://data/rivals/ford_lineup.body.translation", "res://data/rivals/ford_lineup.hp.translation", "res://data/rivals/ford_lineup.style.translation", "res://data/rivals/ford_lineup.mpg.translation", "res://data/rivals/ford_lineup.price.translation", "res://data/rivals/ford_lineup.hype.translation"]
+
+source_file="res://data/rivals/ford_lineup.csv"
+dest_files=["res://data/rivals/ford_lineup.type.translation", "res://data/rivals/ford_lineup.conglomerate.translation", "res://data/rivals/ford_lineup.subsidiary.translation", "res://data/rivals/ford_lineup.year.translation", "res://data/rivals/ford_lineup.month.translation", "res://data/rivals/ford_lineup.day.translation", "res://data/rivals/ford_lineup.name.translation", "res://data/rivals/ford_lineup.body.translation", "res://data/rivals/ford_lineup.hp.translation", "res://data/rivals/ford_lineup.style.translation", "res://data/rivals/ford_lineup.mpg.translation", "res://data/rivals/ford_lineup.price.translation", "res://data/rivals/ford_lineup.hype.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

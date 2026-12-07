@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://dm41xvxj7h53j"]
+
+[ext_resource type="Script" uid="uid://06q121sfoae1" path="res://PitchStudioController.gd" id="1_quahr"]
+[ext_resource type="Texture2D" uid="uid://bw27pxu0dtc47" path="res://Textures/Backgrounds/Screenshot 2026-11-28 162224.png" id="2_x3w8w"]
+
+[node name="Pitch_Studio" type="Control" unique_id=1207796884]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+script = ExtResource("1_quahr")
+
+[node name="CorkBoardBG" type="TextureRect" parent="." unique_id=949398136]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("2_x3w8w")
+expand_mode = 1
+
+[node name="TopHeaderBar" type="PanelContainer" parent="." unique_id=1040629039]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 64.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TopHeaderBar" unique_id=1358219790]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="HeaderSpacer" type="Control" parent="TopHeaderBar/HBoxContainer" unique_id=1177260435]
+custom_minimum_size = Vector2(1840, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BtnClose" type="Button" parent="TopHeaderBar/HBoxContainer" unique_id=545019952]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+
+[node name="LeftConfigPanel" type="PanelContainer" parent="." unique_id=2108320603]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 140.0
+offset_right = 920.0
+offset_bottom = 960.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LeftConfigPanel" unique_id=1707552885]
+layout_mode = 2
+theme_override_constants/separation = 22
+
+[node name="ConfigHeader" type="Label" parent="LeftConfigPanel/VBoxContainer" unique_id=1821712507]
+custom_minimum_size = Vector2(800, 48)
+layout_mode = 2
+
+[node name="ModelNameInput" type="LineEdit" parent="LeftConfigPanel/VBoxContainer" unique_id=706071817]
+custom_minimum_size = Vector2(800, 56)
+layout_mode = 2
+
+[node name="PlatformDropdown" type="OptionButton" parent="LeftConfigPanel/VBoxContainer" unique_id=1298755752]
+custom_minimum_size = Vector2(800, 56)
+layout_mode = 2
+
+[node name="BodyStyleDropdown" type="OptionButton" parent="LeftConfigPanel/VBoxContainer" unique_id=630913643]
+custom_minimum_size = Vector2(800, 56)
+layout_mode = 2
+
+[node name="EngineDropdown" type="OptionButton" parent="LeftConfigPanel/VBoxContainer" unique_id=736479819]
+custom_minimum_size = Vector2(800, 56)
+layout_mode = 2
+
+[node name="InductionDropdown" type="OptionButton" parent="LeftConfigPanel/VBoxContainer" unique_id=859153367]
+custom_minimum_size = Vector2(800, 56)
+layout_mode = 2
+
+[node name="DrivetrainDropdown" type="OptionButton" parent="LeftConfigPanel/VBoxContainer" unique_id=461452599]
+custom_minimum_size = Vector2(800, 56)
+layout_mode = 2
+
+[node name="TrimDropdown" type="OptionButton" parent="LeftConfigPanel/VBoxContainer" unique_id=821841807]
+custom_minimum_size = Vector2(800, 56)
+layout_mode = 2
+
+[node name="RightSpecsPanel" type="PanelContainer" parent="." unique_id=808335915]
+layout_mode = 0
+offset_left = 980.0
+offset_top = 140.0
+offset_right = 1840.0
+offset_bottom = 520.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RightSpecsPanel" unique_id=1202773500]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="SpecsHeader" type="Label" parent="RightSpecsPanel/VBoxContainer" unique_id=150859572]
+custom_minimum_size = Vector2(820, 44)
+layout_mode = 2
+
+[node name="StatsGrid" type="GridContainer" parent="RightSpecsPanel/VBoxContainer" unique_id=996270510]
+custom_minimum_size = Vector2(820, 190)
+layout_mode = 2
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 16
+columns = 2
+
+[node name="TargetMSRPSlider" type="HSlider" parent="RightSpecsPanel/VBoxContainer" unique_id=1571849654]
+custom_minimum_size = Vector2(820, 40)
+layout_mode = 2
+
+[node name="RightCompliancePanel" type="PanelContainer" parent="." unique_id=1613242382]
+layout_mode = 0
+offset_left = 980.0
+offset_top = 540.0
+offset_right = 1840.0
+offset_bottom = 960.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RightCompliancePanel" unique_id=1739092740]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ComplianceHeader" type="Label" parent="RightCompliancePanel/VBoxContainer" unique_id=1656888196]
+custom_minimum_size = Vector2(820, 44)
+layout_mode = 2
+
+[node name="RuleStatusLabel" type="RichTextLabel" parent="RightCompliancePanel/VBoxContainer" unique_id=1268523227]
+custom_minimum_size = Vector2(820, 110)
+layout_mode = 2
+bbcode_enabled = true
+
+[node name="CheckStandardPitch" type="CheckBox" parent="RightCompliancePanel/VBoxContainer" unique_id=2113069866]
+custom_minimum_size = Vector2(820, 44)
+layout_mode = 2
+
+[node name="CheckLoopholePitch" type="CheckBox" parent="RightCompliancePanel/VBoxContainer" unique_id=656023550]
+custom_minimum_size = Vector2(820, 44)
+layout_mode = 2
+
+[node name="ApprovalStamp" type="TextureRect" parent="RightCompliancePanel/VBoxContainer" unique_id=163415277]
+custom_minimum_size = Vector2(820, 44)
+layout_mode = 2
+
+[node name="BottomActionBar" type="HBoxContainer" parent="." unique_id=1439356554]
+layout_mode = 0
+offset_left = 1340.0
+offset_top = 984.0
+offset_right = 1840.0
+offset_bottom = 1048.0
+theme_override_constants/separation = 20
+
+[node name="BtnCancel" type="Button" parent="BottomActionBar" unique_id=1191359502]
+custom_minimum_size = Vector2(180, 64)
+layout_mode = 2
+
+[node name="BtnPitchCar" type="Button" parent="BottomActionBar" unique_id=1298318494]
+custom_minimum_size = Vector2(180, 64)
+layout_mode = 2

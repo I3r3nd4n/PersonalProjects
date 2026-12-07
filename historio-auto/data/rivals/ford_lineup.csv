@@ -1,0 +1,36 @@
+entry_id,type,conglomerate,subsidiary,year,month,day,name,body_class,hp,style,mpg,price,hype_impact
+FRD_RD_57_FCODE,RD,FORD,Ford Engineering,1957,1,1,312ci McCulloch Supercharged Y-Block V8,Engine,300,10,-3,0,9
+FRD_CAR_57_FAIR,CAR,FORD,Ford,1957,1,1,Ford Fairlane 500 Skyliner Retractable,Full-Size,245,76,14,2942,10
+FRD_CAR_57_TBIRD,CAR,FORD,Ford,1957,1,1,Ford Thunderbird 312 Two-Seater,Sports,245,86,15,3408,11
+FRD_CAR_57_TPK,CAR,FORD,Mercury,1957,2,1,Mercury Turnpike Cruiser 368,Full-Size,290,72,13,3758,7
+FRD_CAR_57_MKII,CAR,FORD,Lincoln,1957,1,1,Continental Mark II Luxury Coupe,Luxury,300,88,11,9966,8
+FRD_CAR_57_EDSEL,CAR,FORD,Edsel,1957,9,4,Edsel Citation & Corsair Teletouch,Full-Size,345,42,12,3500,-6
+FRD_RD_58_FE,RD,FORD,Ford Engineering,1958,1,1,FE-Series 352ci Interceptor V8,Engine,300,8,-1,0,8
+FRD_CAR_58_TB4,CAR,FORD,Ford,1958,2,1,Ford Thunderbird 4-Seat Squarebird,Personal Luxury,300,84,14,3631,12
+FRD_CAR_59_GAL,CAR,FORD,Ford,1959,1,1,Ford Galaxie 500 352,Full-Size,300,76,14,2678,8
+FRD_CAR_60_FALC,CAR,FORD,Ford,1960,1,1,Ford Falcon 144 Inline-6,Compact,90,58,27,1974,11
+FRD_CAR_60_COM,CAR,FORD,Mercury,1960,3,1,Mercury Comet Compact Sedan,Compact,90,62,26,2053,8
+FRD_RD_61_390,RD,FORD,Ford Engineering,1961,1,1,390ci FE High-Performance V8,Engine,375,10,-3,0,9
+FRD_CAR_61_CONT,CAR,FORD,Lincoln,1961,1,1,Lincoln Continental Suicide-Door Sedan,Luxury,300,92,12,6067,13
+FRD_RD_63_427,RD,FORD,Ford Race Group,1963,2,1,427ci Side-Oiler High-Riser V8,Engine,425,18,-5,0,14
+FRD_CAR_63_MARS,CAR,FORD,Mercury,1963,1,1,Mercury Marauder 427 S-55 Fastback,Full-Size,425,74,12,3650,10
+FRD_RD_64_CAM,RD,FORD,Ford Race Group,1964,3,1,427ci SOHC Cammer Overhead-Cam V8,Engine,616,24,-7,0,16
+FRD_CAR_64_MUST,CAR,FORD,Ford,1964,4,17,Ford Mustang 289 Hi-Po Pony Car,Pony,271,86,17,2368,22
+FRD_CAR_64_TBOLT,CAR,FORD,Ford,1964,2,1,Ford Fairlane Thunderbolt 427 Drag Spec,Intermediate,425,70,10,3900,13
+FRD_CAR_65_GT350,CAR,FORD,Ford,1965,1,27,Shelby Mustang GT350 289,Pony,306,90,15,4547,16
+FRD_CAR_66_FAIR,CAR,FORD,Ford,1966,1,1,Ford Fairlane GT/A 390,Muscle,335,76,13,2843,11
+FRD_CAR_66_CYC,CAR,FORD,Mercury,1966,1,1,Mercury Cyclone GT 390,Muscle,335,78,13,2891,10
+FRD_CAR_67_COUG,CAR,FORD,Mercury,1967,1,1,Mercury Cougar XR-7 289/390,Pony,320,86,15,2851,14
+FRD_RD_68_428CJ,RD,FORD,Ford Race Group,1968,4,1,428ci Cobra Jet Ram-Air V8,Engine,335,16,-4,0,14
+FRD_CAR_68_TOR,CAR,FORD,Ford,1968,1,1,Ford Torino GT 428 Cobra Jet,Muscle,335,80,12,2772,13
+FRD_CAR_68_MKIII,CAR,FORD,Lincoln,1968,4,1,Continental Mark III Personal Luxury,Luxury,365,88,12,6741,11
+FRD_CAR_69_BOSS3,CAR,FORD,Ford,1969,1,1,Ford Mustang Boss 302 Trans-Am,Pony,290,92,15,3720,17
+FRD_CAR_69_BOSS9,CAR,FORD,Ford,1969,1,1,Ford Mustang Boss 429 NASCAR,Muscle,375,94,10,4798,18
+FRD_CAR_69_MACH,CAR,FORD,Ford,1969,1,1,Ford Mustang Mach 1 428 Cobra Jet,Muscle,335,88,12,3122,16
+FRD_CAR_69_ELIM,CAR,FORD,Mercury,1969,3,1,Mercury Cougar Eliminator 428 CJ,Pony,335,86,12,3400,13
+FRD_CAR_70_MAV,CAR,FORD,Ford,1969,4,17,Ford Maverick 170 Compact,Compact,105,64,23,1995,11
+FRD_CAR_70_TCOB,CAR,FORD,Ford,1970,1,1,Ford Torino Cobra 429 Super Cobra Jet,Muscle,375,84,11,3270,15
+FRD_CAR_71_PINT,CAR,FORD,Ford,1970,9,11,Ford Pinto 1.6L Subcompact,Subcompact,75,54,26,1919,12
+FRD_CAR_71_COM,CAR,FORD,Mercury,1971,1,1,Mercury Comet GT 302,Compact,210,66,18,2550,8
+FRD_CAR_72_GTS,CAR,FORD,Ford,1972,1,1,Ford Gran Torino Sport 351 Cobra Jet,Intermediate,248,78,15,3094,9
+FRD_CAR_74_MUST2,CAR,FORD,Ford,1973,9,21,Ford Mustang II 2.3L/2.8L Subcompact,Subcompact,105,68,22,3134,14

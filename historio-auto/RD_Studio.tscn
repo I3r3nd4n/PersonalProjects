@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://c67n1qnc2gqvv"]
+
+[ext_resource type="Script" uid="uid://dgkrxmtvt6bak" path="res://RDStudioController.gd" id="1_kswm5"]
+[ext_resource type="Texture2D" uid="uid://rq4446wwkeld" path="res://Textures/Backgrounds/Screenshot 2026-11-28 162211.png" id="2_40l3p"]
+
+[node name="RD_Studio" type="Control" unique_id=1495383310]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+script = ExtResource("1_kswm5")
+
+[node name="BlueprintBG" type="TextureRect" parent="." unique_id=1121351678]
+texture_filter = 2
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("2_40l3p")
+expand_mode = 1
+
+[node name="TopHeaderBar" type="PanelContainer" parent="." unique_id=1578747200]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 64.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TopHeaderBar" unique_id=830511879]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="TitleLabel" type="Label" parent="TopHeaderBar/HBoxContainer" unique_id=1010257033]
+custom_minimum_size = Vector2(360, 48)
+layout_mode = 2
+
+[node name="ActiveProjectLabel" type="Label" parent="TopHeaderBar/HBoxContainer" unique_id=404648099]
+custom_minimum_size = Vector2(540, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ResearchBar" type="ProgressBar" parent="TopHeaderBar/HBoxContainer" unique_id=943750013]
+custom_minimum_size = Vector2(360, 28)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="BudgetLabel" type="Label" parent="TopHeaderBar/HBoxContainer" unique_id=668331730]
+custom_minimum_size = Vector2(260, 48)
+layout_mode = 2
+
+[node name="BtnClose" type="Button" parent="TopHeaderBar/HBoxContainer" unique_id=962613674]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+
+[node name="CategoryFilterBar" type="HBoxContainer" parent="." unique_id=577164779]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 80.0
+offset_right = 1464.0
+offset_bottom = 124.0
+theme_override_constants/separation = 12
+
+[node name="BtnAll" type="Button" parent="CategoryFilterBar" unique_id=507001750]
+custom_minimum_size = Vector2(180, 44)
+layout_mode = 2
+
+[node name="BtnEngine" type="Button" parent="CategoryFilterBar" unique_id=530592701]
+custom_minimum_size = Vector2(180, 44)
+layout_mode = 2
+
+[node name="BtnDrivetrain" type="Button" parent="CategoryFilterBar" unique_id=1270552277]
+custom_minimum_size = Vector2(180, 44)
+layout_mode = 2
+
+[node name="BtnBody" type="Button" parent="CategoryFilterBar" unique_id=1316274936]
+custom_minimum_size = Vector2(180, 44)
+layout_mode = 2
+
+[node name="BtnConcept" type="Button" parent="CategoryFilterBar" unique_id=1859397161]
+custom_minimum_size = Vector2(180, 44)
+layout_mode = 2
+
+[node name="TechTreeCanvas" type="Control" parent="." unique_id=2029359585]
+clip_contents = true
+anchors_preset = 0
+offset_left = 24.0
+offset_top = 140.0
+offset_right = 1464.0
+offset_bottom = 1056.0
+
+[node name="TreePanContainer" type="Control" parent="TechTreeCanvas" unique_id=1039418492]
+anchors_preset = 0
+offset_right = 3200.0
+offset_bottom = 2000.0
+
+[node name="ConnectionLines" type="Node2D" parent="TechTreeCanvas/TreePanContainer" unique_id=287438012]
+
+[node name="NodesContainer" type="Control" parent="TechTreeCanvas/TreePanContainer" unique_id=1671470724]
+z_index = 1
+anchors_preset = 0
+offset_right = 3200.0
+offset_bottom = 2000.0
+
+[node name="SketchSidebar" type="PanelContainer" parent="." unique_id=525607120]
+layout_mode = 0
+offset_left = 1488.0
+offset_top = 80.0
+offset_right = 1896.0
+offset_bottom = 1056.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SketchSidebar" unique_id=1786692887]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SketchTitle" type="Label" parent="SketchSidebar/VBoxContainer" unique_id=1080069599]
+custom_minimum_size = Vector2(384, 44)
+layout_mode = 2
+
+[node name="SketchHighlight" type="TextureRect" parent="SketchSidebar/VBoxContainer" unique_id=1078208047]
+custom_minimum_size = Vector2(384, 560)
+layout_mode = 2
+
+[node name="TechDetailsText" type="RichTextLabel" parent="SketchSidebar/VBoxContainer" unique_id=1261259578]
+custom_minimum_size = Vector2(384, 330)
+layout_mode = 2
+bbcode_enabled = true

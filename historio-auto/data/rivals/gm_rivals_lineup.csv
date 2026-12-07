@@ -1,0 +1,34 @@
+entry_id,type,conglomerate,subsidiary,year,month,day,name,body_class,hp,style,mpg,price,hype_impact
+GM_RD_57_283FI,RD,GM,Chevrolet Engineering,1957,1,1,283ci Ramjet Fuel-Injected Small-Block V8,Engine,283,12,0,0,10
+GM_CAR_57_BEL,CAR,GM,Chevrolet,1957,1,1,Chevrolet Bel Air 283 Fuelie,Full-Size,283,86,15,2511,13
+GM_CAR_57_ELDB,CAR,GM,Cadillac,1957,3,1,Cadillac Eldorado Brougham Stainless-Roof,Luxury,325,94,10,13074,11
+GM_CAR_57_CENT,CAR,GM,Buick,1957,1,1,Buick Century 364 Caballero,Full-Size,300,74,13,3354,7
+GM_CAR_58_IMP,CAR,GM,Chevrolet,1958,1,1,Chevrolet Bel Air Impala 348,Full-Size,280,82,14,2693,11
+GM_CAR_60_CORV,CAR,GM,Chevrolet,1960,1,1,Chevrolet Corvair Rear-Engine Air-Cooled,Compact,80,72,26,2038,12
+GM_RD_61_215V8,RD,GM,Buick-Olds Engineering,1961,1,1,215ci All-Aluminum Small-Block V8,Engine,185,10,5,0,9
+GM_RD_61_409,RD,GM,Chevrolet Race Group,1961,2,1,409ci W-Series Dual-Quad Big-Block V8,Engine,409,16,-4,0,13
+GM_CAR_61_IMP4,CAR,GM,Chevrolet,1961,3,1,Chevrolet Impala SS 409,Full-Size,360,80,12,3200,14
+GM_CAR_62_JETF,CAR,GM,Oldsmobile,1962,4,1,Oldsmobile F-85 Jetfire Turbocharged V8,Compact,215,74,19,3049,10
+GM_CAR_62_NOV,CAR,GM,Chevrolet,1962,1,1,Chevrolet Chevy II Nova 400,Compact,120,60,24,2262,8
+GM_CAR_63_VETT,CAR,GM,Chevrolet,1963,1,1,Chevrolet Corvette Sting Ray Split-Window,Sports,360,96,14,4257,18
+GM_CAR_63_RIV,CAR,GM,Buick,1963,1,1,Buick Riviera Bill Mitchell Personal Coupe,Personal Luxury,325,92,13,4333,15
+GM_CAR_64_CHEV,CAR,GM,Chevrolet,1964,1,1,Chevrolet Chevelle Malibu SS 327,Intermediate,300,76,15,2647,12
+GM_CAR_64_442,CAR,GM,Oldsmobile,1964,4,1,Oldsmobile Cutlass 4-4-2 Police Pursuit,Muscle,310,76,14,2850,11
+GM_RD_65_396,RD,GM,Chevrolet Engineering,1965,2,1,396ci Mark IV Porcupine-Head Big-Block V8,Engine,425,18,-4,0,14
+GM_CAR_65_GS,CAR,GM,Buick,1965,1,1,Buick Skylark Gran Sport 400,Muscle,325,78,13,3100,10
+GM_CAR_65_CAP,CAR,GM,Chevrolet,1965,1,1,Chevrolet Caprice Custom Hardtop,Full-Size,325,78,13,3347,8
+GM_CAR_66_TORO,CAR,GM,Oldsmobile,1966,1,1,Oldsmobile Toronado Front-Wheel-Drive 425,Personal Luxury,385,90,12,4617,15
+GM_CAR_66_CH396,CAR,GM,Chevrolet,1966,1,1,Chevrolet Chevelle SS 396,Muscle,375,84,12,2776,15
+GM_CAR_67_CAM,CAR,GM,Chevrolet,1966,9,29,Chevrolet Camaro RS/SS & Z/28,Pony,295,88,16,2466,18
+GM_CAR_67_ELD,CAR,GM,Cadillac,1967,1,1,Cadillac Eldorado Front-Drive 429,Luxury,340,92,11,6277,12
+GM_CAR_68_442W,CAR,GM,Oldsmobile,1968,1,1,Oldsmobile 4-4-2 Hurst/Olds 455,Muscle,390,86,11,3695,14
+GM_CAR_68_NOV,CAR,GM,Chevrolet,1968,1,1,Chevrolet Chevy II Nova SS 396,Compact,375,78,12,2850,13
+GM_RD_69_ZL1,RD,GM,Chevrolet Race Group,1969,3,1,427ci ZL1 All-Aluminum Can-Am Big-Block V8,Engine,430,22,-5,0,15
+GM_CAR_69_COPO,CAR,GM,Chevrolet,1969,4,1,Chevrolet Camaro ZL1 & COPO 427,Pony,425,90,10,7200,16
+GM_CAR_70_LS6,CAR,GM,Chevrolet,1970,1,1,Chevrolet Chevelle SS 454 LS6,Muscle,450,90,10,3600,19
+GM_CAR_70_GSX,CAR,GM,Buick,1970,3,1,Buick GSX Stage 1 455,Muscle,360,88,11,4200,16
+GM_CAR_70_MCAR,CAR,GM,Chevrolet,1970,1,1,Chevrolet Monte Carlo SS 454,Personal Luxury,360,84,12,3123,13
+GM_CAR_70_CAM2,CAR,GM,Chevrolet,1970,2,26,Chevrolet Camaro Z/28 Second-Gen 350 LT-1,Pony,360,92,13,3400,17
+GM_CAR_71_VEGA,CAR,GM,Chevrolet,1970,9,10,Chevrolet Vega 2300 Aluminum-Block Subcompact,Subcompact,90,62,25,2090,11
+GM_CAR_73_APOL,CAR,GM,Buick,1973,4,1,Buick Apollo X-Body Compact,Compact,150,60,18,2605,6
+GM_CAR_73_OMEG,CAR,GM,Oldsmobile,1973,1,1,Oldsmobile Omega Compact,Compact,150,60,18,2613,6

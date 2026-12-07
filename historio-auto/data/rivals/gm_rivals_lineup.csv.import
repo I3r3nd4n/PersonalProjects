@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://x1pluih0qm06"
+
+[deps]
+
+files=["res://data/rivals/gm_rivals_lineup.type.translation", "res://data/rivals/gm_rivals_lineup.conglomerate.translation", "res://data/rivals/gm_rivals_lineup.subsidiary.translation", "res://data/rivals/gm_rivals_lineup.year.translation", "res://data/rivals/gm_rivals_lineup.month.translation", "res://data/rivals/gm_rivals_lineup.day.translation", "res://data/rivals/gm_rivals_lineup.name.translation", "res://data/rivals/gm_rivals_lineup.body.translation", "res://data/rivals/gm_rivals_lineup.hp.translation", "res://data/rivals/gm_rivals_lineup.style.translation", "res://data/rivals/gm_rivals_lineup.mpg.translation", "res://data/rivals/gm_rivals_lineup.price.translation", "res://data/rivals/gm_rivals_lineup.hype.translation"]
+
+source_file="res://data/rivals/gm_rivals_lineup.csv"
+dest_files=["res://data/rivals/gm_rivals_lineup.type.translation", "res://data/rivals/gm_rivals_lineup.conglomerate.translation", "res://data/rivals/gm_rivals_lineup.subsidiary.translation", "res://data/rivals/gm_rivals_lineup.year.translation", "res://data/rivals/gm_rivals_lineup.month.translation", "res://data/rivals/gm_rivals_lineup.day.translation", "res://data/rivals/gm_rivals_lineup.name.translation", "res://data/rivals/gm_rivals_lineup.body.translation", "res://data/rivals/gm_rivals_lineup.hp.translation", "res://data/rivals/gm_rivals_lineup.style.translation", "res://data/rivals/gm_rivals_lineup.mpg.translation", "res://data/rivals/gm_rivals_lineup.price.translation", "res://data/rivals/gm_rivals_lineup.hype.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
